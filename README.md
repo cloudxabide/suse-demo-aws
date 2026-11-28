@@ -1,5 +1,8 @@
 # SUSE Demo Environment - AWS
 
+[!NOTE]
+> This was my first "complete project" that I employed AI (Claude Code) to help me build start-to-finish.  Goot times.  This fact is unimportant, but I wanted to mark this time in my historical timeline ;-)
+
 ## Purpose
 This repository contains OpenTofu projects to deploy a SUSE demo environment (Rancher Manager, SUSE Observability, SUSE Security) running in AWS.  The infrastructure code here will deploy the core product with fundamental configuration needed.  After that, the demo requires some interactive updates via the WebUI or Kubernetes API.
 
