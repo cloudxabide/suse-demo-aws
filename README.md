@@ -1,6 +1,6 @@
 # SUSE Demo Environment - AWS
 
-[!NOTE]
+> [!NOTE]
 > This was my first "complete project" that I employed AI (Claude Code) to help me build start-to-finish.  Goot times.  This fact is unimportant, but I wanted to mark this time in my historical timeline ;-)
 
 ## Purpose
